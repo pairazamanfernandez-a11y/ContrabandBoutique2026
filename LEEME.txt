@@ -1,0 +1,26 @@
+CONTRABAND BOUTIQUE — EDITOR CLOUD
+
+Esta versión incluye:
+- Editor interno para textos, productos, precios y colores.
+- Productos sin un número fijo.
+- Carga de fotografías desde celular.
+- Fotografías almacenadas en Netlify Blobs.
+- Contenido almacenado en Netlify Blobs.
+- Cambios visibles para todos los visitantes después de guardar.
+- Diseño responsive.
+
+CONFIGURACIÓN OBLIGATORIA EN NETLIFY:
+1. Abre tu proyecto en Netlify.
+2. Ve a Project configuration > Environment variables.
+3. Crea la variable ADMIN_PASSWORD.
+4. Pon una contraseña que solo tú conozcas.
+5. Vuelve a desplegar el ZIP.
+
+Después:
+- Abre tu web.
+- Pulsa “EDITAR WEB”.
+- Introduce la contraseña.
+- Modifica productos, textos, colores o fotos.
+- Pulsa “GUARDAR CAMBIOS”.
+
+Las imágenes individuales tienen un límite de 8 MB en este editor. El almacenamiento total depende del plan y límites de Netlify.
